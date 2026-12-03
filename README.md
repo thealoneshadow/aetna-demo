@@ -1,16 +1,15 @@
-# aetna-demoHi Team,
+Hi IOSSAC Team,
 
-I would like to request exceptional approval to allow the users to continue accessing the Live environment while we investigate the issue.
+We would like to request an exceptional approval to allow users to continue accessing the Live environment while we investigate the issue.
 
-Since the issue was not identified or addressed during the testing phase, we need to understand why it was not properly tested and why the functionality is not working as expected.
+The issue appears to be related to functionality that may not have been adequately tested in the lower environments. We would like to retain users' access to the Live environment in the interim to avoid any disruption to their ongoing activities.
 
-In the meantime, I would request that users retain access to the Live environment to avoid disruption to their ongoing activities.
+Meanwhile, we will investigate why the issue was not identified during testing and work towards identifying the root cause.
 
-Additionally, I suggest testing the same functionality in the FISH or GAME environments to determine whether there are any other underlying factors contributing to the issue.
+We also suggest validating the functionality in the FISH or GAME environments to determine whether the issue is specific to the current environment or related to the recent change.
 
-Could you also confirm whether this issue is related to the same recent change?
-
-Please investigate and share your findings so that we can identify the root cause and determine the appropriate next steps.
+Could you please review our request and provide exceptional approval for users to continue accessing the Live environment until the investigation is completed?
 
 Thanks & Regards,
+Divyanshu
 Divyanshu
